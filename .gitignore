@@ -1,0 +1,17 @@
+# Build output Maven
+target/
+
+# File konfigurasi lokal NetBeans
+nbactions.xml
+nb-configuration.xml
+nbproject/private/
+
+# File kompilasi & log Java
+*.class
+*.log
+hs_err_pid*
+
+# File sampah sistem operasi
+Thumbs.db
+Desktop.ini
+.DS_Store

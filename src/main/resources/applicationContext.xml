@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+                           http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Bean akses data film (DAO) -->
+    <bean id="filmDAO" class="dao.FilmDAO"/>
+
+    <!-- Bean layanan bisnis dengan injeksi FilmDAO -->
+    <bean id="filmService" class="service.FilmService">
+        <property name="filmDAO" ref="filmDAO"/>
+    </bean>
+
+    <!-- Bean controller penghubung View dan Service -->
+    <bean id="filmController" class="controller.FilmController">
+        <property name="filmService" ref="filmService"/>
+    </bean>
+</beans>
